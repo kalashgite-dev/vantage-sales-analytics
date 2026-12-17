@@ -1,0 +1,43 @@
+product_id,product_name,category,unit_price,unit_cost,launch_date
+PROD-001,Pulse ANC Headphones,Audio,329.0,164.5,2022-08-21
+PROD-002,Echo Mini Speaker,Audio,59.0,25.4,2022-12-08
+PROD-003,Echo Max Speaker,Audio,189.0,87.0,2023-12-04
+PROD-004,Drift Wireless Earbuds,Audio,129.0,58.0,2023-01-15
+PROD-005,Studio One Headphones,Audio,249.0,122.0,2022-04-20
+PROD-006,Wave Soundbar,Audio,279.0,139.5,2024-04-21
+PROD-007,Loop Clip Earbuds,Audio,79.0,34.0,2024-07-12
+PROD-008,Orbit Smartwatch S2,Wearables,249.0,124.5,2022-11-26
+PROD-009,Orbit Kids Band,Wearables,79.0,34.0,2023-08-16
+PROD-010,Stride Fitness Band,Wearables,99.0,46.0,2022-01-28
+PROD-011,Halo Sleep Ring,Wearables,299.0,158.0,2024-11-20
+PROD-012,Trek GPS Watch,Wearables,349.0,181.0,2023-03-24
+PROD-013,Vibe Smart Ring,Wearables,199.0,97.0,2024-11-20
+PROD-014,Tempo Sport Watch,Wearables,179.0,88.0,2023-11-29
+PROD-015,Lumen Smart Bulb,Smart Home,39.0,17.0,2022-02-02
+PROD-016,Hearth Smart Plug,Smart Home,29.0,11.0,2022-06-01
+PROD-017,Aura Security Cam,Smart Home,119.0,58.0,2023-02-23
+PROD-018,Nook Video Doorbell,Smart Home,149.0,78.0,2023-12-29
+PROD-019,Breeze Smart Thermostat,Smart Home,199.0,104.0,2022-12-16
+PROD-020,Glow Light Strip,Smart Home,49.0,21.0,2024-11-14
+PROD-021,Sentry Door Lock,Smart Home,229.0,126.0,2024-05-11
+PROD-022,Nova 14 Laptop,Computing,1199.0,828.0,2022-01-29
+PROD-023,Nova 16 Creator,Computing,1699.0,1207.0,2023-05-24
+PROD-024,Slate Pro Tablet,Computing,649.0,428.0,2022-12-21
+PROD-025,Slate Air Tablet,Computing,449.0,288.0,2024-11-28
+PROD-026,Core Mini PC,Computing,799.0,544.0,2023-08-20
+PROD-027,Clarity 27 Monitor,Computing,379.0,247.0,2022-02-14
+PROD-028,Type 75 Keyboard,Computing,129.0,74.0,2023-10-18
+PROD-029,Arc Mechanical Keyboard,Gaming,149.0,76.0,2022-06-22
+PROD-030,Glide Gaming Mouse,Gaming,89.0,42.0,2022-01-26
+PROD-031,Apex Controller,Gaming,69.0,33.0,2022-08-14
+PROD-032,Apex Pro Controller,Gaming,129.0,66.0,2023-04-20
+PROD-033,Pulse Gaming Headset,Gaming,119.0,57.0,2022-11-10
+PROD-034,Frame Handheld Console,Gaming,399.0,267.0,2024-02-17
+PROD-035,Flux Racing Wheel,Gaming,299.0,182.0,2023-12-24
+PROD-036,Volt 65W Charger,Accessories,49.0,18.0,2022-09-22
+PROD-037,Snap Phone Stand,Accessories,29.0,9.0,2023-01-25
+PROD-038,Weave USB-C Cable,Accessories,19.0,5.5,2022-04-12
+PROD-039,Carry Laptop Sleeve,Accessories,39.0,15.0,2022-02-28
+PROD-040,Peak Power Bank,Accessories,69.0,28.0,2023-10-23
+PROD-041,Roam Travel Adapter,Accessories,35.0,13.0,2024-03-09
+PROD-042,Shield Screen Kit,Accessories,25.0,8.0,2024-06-08

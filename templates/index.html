@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vantage — Sales Intelligence | Kalash Gite</title>
+  <meta name="description" content="Vantage is a sales analytics dashboard by Kalash Gite. It analyses revenue, profit, customer behaviour, and product performance with Python, SQL, Pandas, and Power BI.">
+  <meta name="author" content="Kalash Gite">
+  <meta name="theme-color" content="#F3EEE3">
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
+  <link rel="preload" href="{{ url_for('static', filename='fonts/manrope.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ url_for('static', filename='fonts/instrument-serif-italic.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to dashboard</a>
+
+  <div class="bg-decor" aria-hidden="true">
+    <span class="bg-blob bg-blob--coral"></span>
+    <span class="bg-blob bg-blob--lilac"></span>
+    <span class="bg-dots"></span>
+  </div>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#overview" aria-label="Vantage, by Kalash Gite. Go to overview.">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round">
+              <path d="M32 12v40"/>
+              <path d="M6.7 22l50.6 20"/>
+              <path d="M57.3 22L6.7 42"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Vantage<sup>BI</sup></span>
+          <span class="brand-by">by Kalash Gite</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Dashboard sections">
+        <a class="nav-link" href="#overview" data-view="overview">Overview</a>
+        <a class="nav-link" href="#customers" data-view="customers">Customers</a>
+        <a class="nav-link" href="#products" data-view="products">Products</a>
+        <a class="nav-link" href="#insights" data-view="insights">Insights</a>
+        <a class="nav-link" href="#powerbi" data-view="powerbi">Power BI</a>
+      </nav>
+
+      <div class="topbar-actions" id="filterBar">
+        <label class="select-wrap">
+          <span class="sr-only">Fiscal year</span>
+          <select id="yearSelect" aria-label="Fiscal year"></select>
+        </label>
+        <label class="select-wrap select-wrap--region">
+          <span class="sr-only">Region</span>
+          <select id="regionSelect" aria-label="Region"></select>
+        </label>
+        <a class="btn btn-ghost btn-sm export-btn" id="exportBtn" href="/api/export/sales.csv" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Export CSV</span>
+        </a>
+      </div>
+    </div>
+    <div class="load-bar" id="loadBar" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="view" class="view" aria-live="polite"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-kicker">Sales intelligence · Portfolio project</p>
+          <p class="footer-word">Vantage<span aria-hidden="true">*</span></p>
+        </div>
+        <div class="footer-meta">
+          <p class="footer-copy">&copy; 2026 Kalash Gite. All rights reserved.</p>
+          <p class="footer-note">Designed, built, and analysed by Kalash Gite. The dataset is synthetic and made for demonstration.</p>
+          <p class="footer-stack"><span>Python</span><span>SQL</span><span>Pandas</span><span>Power BI</span></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Vantage | Sales Intelligence</span>
+        <span>Copyright &copy; 2026 Kalash Gite. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="status" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">Vantage needs JavaScript to draw the charts. Enable JavaScript, or open the CSV exports and Power BI pack from the project folder.</div>
+  </noscript>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</body>
+</html>

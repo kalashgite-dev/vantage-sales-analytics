@@ -1,0 +1,265 @@
+{
+  "name": "Vantage — Editorial Ledger",
+  "dataColors": [
+    "#FF4D24",
+    "#2A4CFF",
+    "#B9DF2C",
+    "#16130F",
+    "#8B6CFF",
+    "#FFB52E",
+    "#1E9E8F",
+    "#B9B0A2"
+  ],
+  "foreground": "#16130F",
+  "background": "#F4EEE2",
+  "foregroundNeutral": "#6D665C",
+  "backgroundNeutral": "#D8CFC0",
+  "tableAccent": "#FF4D24",
+  "good": "#2F7D32",
+  "neutral": "#B7791F",
+  "bad": "#C6361B",
+  "maximum": "#2A4CFF",
+  "center": "#C9B8FF",
+  "minimum": "#FFFDF8",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Manrope",
+      "fontSize": 32,
+      "color": "#16130F",
+      "fontWeight": "bold"
+    },
+    "title": {
+      "fontFace": "Manrope",
+      "fontSize": 14,
+      "color": "#16130F",
+      "fontWeight": "bold"
+    },
+    "header": {
+      "fontFace": "Manrope",
+      "fontSize": 12,
+      "color": "#16130F",
+      "fontWeight": "bold"
+    },
+    "label": {
+      "fontFace": "DM Mono",
+      "fontSize": 10,
+      "color": "#6D665C"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFDF8" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#16130F" } },
+            "radius": 18
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#16130F" } },
+            "position": "Outer",
+            "preset": "BottomRight",
+            "transparency": 86,
+            "angle": 45,
+            "distance": 4
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Manrope",
+            "fontSize": 13,
+            "bold": true,
+            "fontColor": { "solid": { "color": "#16130F" } },
+            "background": { "solid": { "color": "#FFFDF8" } },
+            "alignment": "left"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F4EEE2" } },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": { "solid": { "color": "#F4EEE2" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "fontFamily": "Manrope",
+            "fontSize": 28,
+            "bold": true,
+            "color": { "solid": { "color": "#16130F" } }
+          }
+        ],
+        "categoryLabels": [
+          {
+            "fontFamily": "DM Mono",
+            "fontSize": 10,
+            "color": { "solid": { "color": "#6D665C" } }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFDF8" } }
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFDF8" } }
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#16130F" } },
+            "radius": 16
+          }
+        ],
+        "header": [
+          {
+            "fontFamily": "DM Mono",
+            "fontSize": 10,
+            "fontColor": { "solid": { "color": "#6D665C" } }
+          }
+        ],
+        "items": [
+          {
+            "fontFamily": "Manrope",
+            "fontSize": 11,
+            "fontColor": { "solid": { "color": "#16130F" } }
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontal": true,
+            "gridHorizontalColor": { "solid": { "color": "#E7DFD2" } },
+            "rowPadding": 6
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontFamily": "DM Mono",
+            "fontSize": 10,
+            "bold": false,
+            "fontColor": { "solid": { "color": "#6D665C" } }
+          }
+        ],
+        "values": [
+          {
+            "fontFamily": "Manrope",
+            "fontSize": 11,
+            "fontColor": { "solid": { "color": "#16130F" } }
+          }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontal": true,
+            "gridHorizontalColor": { "solid": { "color": "#E7DFD2" } }
+          }
+        ]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "lines": [
+          {
+            "strokeWidth": 2.5,
+            "showMarker": false,
+            "lineStyle": "solid"
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "position": "TopCenter",
+            "fontFamily": "DM Mono",
+            "fontSize": 9
+          }
+        ]
+      }
+    },
+    "barChart": {
+      "*": {
+        "bars": [
+          {
+            "fill": { "solid": { "color": "#2A4CFF" } }
+          }
+        ]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "slices": [
+          {
+            "innerRadius": 62
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "position": "Right",
+            "fontFamily": "Manrope",
+            "fontSize": 10
+          }
+        ]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}
